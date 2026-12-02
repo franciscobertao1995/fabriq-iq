@@ -1,0 +1,11 @@
+From data to decision - Microsoft Fabric and Microsoft IQ
+=====================================================
+1. Unzip the whole folder (keep the folder structure).
+2. Double-click index.html (Edge or Chrome). It works offline.
+3. Press F for full screen.
+
+Keys:  <- -> / Space  navigate   1-9  jump to slide   V  demo library
+       T  business / technical wording   F  full screen   Esc  close panels
+
+Some capabilities are in preview and subject to change.
+Scenario data in the interactive demos is fictional.

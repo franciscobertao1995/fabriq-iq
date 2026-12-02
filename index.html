@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From data to decision — Microsoft IQ + Fabric</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="deck">
+<div id="stage">
+
+<div class="topbar">
+  <div class="brand"><span class="ms"><i></i><i></i><i></i><i></i></span><span>Microsoft Fabric · IQ journey</span></div>
+  <div class="scnbar" id="scnBar" role="group" aria-label="Scenario"></div>
+  <div class="crumb" id="crumb"></div>
+</div>
+
+<!-- ============ 1. TITLE ============ -->
+<section class="slide" id="s-title" data-title="Welcome">
+  <canvas id="bgcanvas"></canvas>
+  <div class="inner">
+    <div class="tl">
+      <div class="eyebrow">What's new in Microsoft Fabric &amp; Microsoft IQ</div>
+      <h1>From data to <span class="grad">decision</span></h1>
+      <p class="lede">Your data, your work context and the outside world, answered in one conversation. See what it looks like, then see how it's built.</p>
+      <div class="chips-line">
+        <span class="pill"><img src="assets/img/icon-fabric-iq.png" alt="">OneLake</span><span class="ar">→</span>
+        <span class="pill">🤖 AI agents</span><span class="ar">→</span>
+        <span class="pill">📊 Reports &amp; apps</span><span class="ar">→</span>
+        <span class="pill"><img src="assets/img/icon-work-iq.png" alt="">Copilot</span>
+      </div>
+      <div class="row" style="margin-top:40px">
+        <button class="btn p" data-go="next">Pick your scenario&nbsp;▸</button>
+        <button class="btn g" data-goto="s-sim">Jump to the decision demo</button>
+      </div>
+    </div>
+    <div class="tz" id="teaser" aria-label="Preview of a Microsoft 365 Copilot answer">
+      <div class="tzh"><span class="av"></span><b>Microsoft 365 Copilot</b><span class="live">● live preview</span></div>
+      <div class="tzq" id="tzQ"></div>
+      <div class="tzb" id="tzF" style="--lc:var(--s1)"><div class="src"><img src="assets/img/icon-fabric-iq.png" alt="">Fabric IQ · the numbers</div><p></p></div>
+      <div class="tzb" id="tzW" style="--lc:var(--s4)"><div class="src"><img src="assets/img/icon-work-iq.png" alt="">Work IQ · the why</div><p></p></div>
+      <div class="tzb" id="tzB" style="--lc:var(--pink)"><div class="src"><img src="assets/img/icon-web-iq.png" alt="">Web IQ · the outside view</div><p></p></div>
+      <div class="tza" id="tzA"><h5>★ Next best action</h5><p></p></div>
+    </div>
+  </div>
+  <div class="contact" id="contact" hidden></div>
+</section>
+
+<!-- ============ 2. SCENARIO ============ -->
+<section class="slide" id="s-scn" data-title="Pick your scenario">
+  <div class="eyebrow">Start with a decision</div>
+  <h2>Which decision do you want <span class="grad">to make faster?</span></h2>
+  <p class="lede">Pick the story closest to your business. The demos that follow use it.</p>
+  <div class="scns" id="scnCards"></div>
+  <div class="row scn-foot"><button class="btn p" data-go="next">See the outcome&nbsp;▸</button><span class="hint">You can switch scenario at any time from the top bar.</span></div>
+</section>
+
+<!-- ============ 3. SIMULATOR (THE OUTCOME) ============ -->
+<section class="slide" id="s-sim" data-title="The outcome" style="--c:var(--s4)">
+  <div class="eyebrow">The outcome · try it</div>
+  <h2>Switch the IQ layers on, <span style="color:var(--s4)">watch the decision change.</span></h2>
+  <span class="fict">Illustrative scenario · fictional data</span>
+  <div class="simgrid">
+    <div class="ctl">
+      <div class="scn" id="simScn"></div>
+      <div><h4>1 · Ask a question</h4><div class="qs" id="simQs"></div></div>
+      <div><h4>2 · Choose the intelligence</h4><div class="lyrs" id="simLayers"></div></div>
+      <div class="meter"><div class="mt"><span>Decision confidence</span><b id="meterLbl">—</b></div><div class="bar"><i id="meterBar"></i></div></div>
+      <button class="btn sm g" id="simAuto" style="align-self:flex-start">▶ Auto-play the story</button>
+    </div>
+    <div class="answer" id="simAns"></div>
+  </div>
+</section>
+
+<!-- ============ 4. MICROSOFT IQ ============ -->
+<section class="slide" id="s-iq" data-title="Microsoft IQ">
+  <div class="eyebrow">What just happened</div>
+  <h2>Microsoft IQ: intelligence that <span class="grad">knows your business</span></h2>
+  <p class="lede">That answer combined three kinds of context. Microsoft IQ brings them together, so AI answers with what's true for <i>your</i> organization.</p>
+  <div class="pillars" id="pillars">
+    <button class="pillar" data-iq="work"><span class="ico"><img src="assets/img/icon-work-iq.png" alt=""></span><h3>Work IQ</h3><div class="tag">How your employees work</div><div class="more">Emails, meetings, chats and files: the context that explains <i>why</i> things happen.</div><div class="demo">★ You just saw it: meeting and email context</div></button>
+    <button class="pillar" data-iq="foundry"><span class="ico"><img src="assets/img/icon-foundry-iq.png" alt=""></span><h3>Foundry IQ</h3><div class="tag">How your agents unlock knowledge</div><div class="more">A knowledge layer so the agents you build reason over your enterprise sources.</div><div class="demo dim">The agents you build can draw on the same context</div></button>
+    <button class="pillar" data-iq="fabric"><span class="ico"><img src="assets/img/icon-fabric-iq.png" alt=""></span><h3>Fabric IQ</h3><div class="tag">How your business operates</div><div class="more">Governed Power BI semantic models and business definitions: the numbers everyone already trusts.</div><div class="demo">★ You just saw it: answers grounded in Power BI data</div></button>
+    <button class="pillar" data-iq="web"><span class="ico"><img src="assets/img/icon-web-iq.png" alt=""></span><h3>Web IQ</h3><div class="tag">How you connect to real-world info</div><div class="more">Fresh information from outside your four walls: markets, suppliers and news.</div><div class="demo">★ You just saw it: external signals</div></button>
+    <span class="plus" style="left:calc(25% - 17px)">+</span><span class="plus" style="left:calc(50% - 17px)">+</span><span class="plus" style="left:calc(75% - 17px)">+</span>
+  </div>
+  <div class="iq-foot">
+    <div class="iq-eq">Governed data <span style="color:var(--mint)">+</span> work context <span style="color:var(--mint)">+</span> the real world <span style="color:var(--mint)">=</span> <span class="grad">better decisions</span></div>
+    <button class="thumb" id="iqThumb"><img src="assets/img/microsoft-iq.png" alt="Microsoft IQ overview slide">View original slide</button>
+  </div>
+</section>
+
+<!-- ============ 5. HUB ============ -->
+<section class="slide" id="s-hub" data-title="The journey">
+  <div class="eyebrow">How do you get there?</div>
+  <h2>One platform. Four steps. <span class="grad">Better decisions.</span></h2>
+  <p class="lede">Follow one piece of business data from the systems it lives in to the person who has to act on it.</p>
+  <div class="hub">
+    <div class="sources"><span class="lbl">Your data</span><span class="srcchip">ERP</span><span class="srcchip">CRM</span><span class="srcchip">Databases</span><span class="srcchip">Files &amp; Excel</span><span class="srcchip">Streams &amp; IoT</span><span class="row" style="margin-left:auto"><button class="btn sm p" id="playStory">▶ Play the story</button></span></div>
+    <div class="track" id="track">
+      <span class="packet" id="packet"></span>
+      <button class="node" data-stage="0" style="--c:var(--s1)" data-goto="s-lake"><div class="badge-n">1</div><div class="who">Unify</div><h3>OneLake</h3><p>ERP, CRM, databases and files land in one governed lake.</p><div class="line"><span class="biz">One trusted copy of the data.</span><span class="tech">Mirroring · Shortcuts · Pipelines into Delta tables.</span></div><div class="go">Explore step 1 →</div></button>
+      <button class="node" data-stage="1" style="--c:var(--s2)" data-goto="s-agent"><div class="badge-n">2</div><div class="who">Build with agents</div><h3>Process the data</h3><p>AI agents build the pipelines, notebooks and models from a prompt.</p><div class="line"><span class="biz">Weeks of data work in an afternoon.</span><span class="tech">GitHub Copilot and Fabric Copilot agent mode.</span></div><div class="go">Explore step 2 →</div></button>
+      <button class="node" data-stage="2" style="--c:var(--s3)" data-goto="s-report"><div class="badge-n">3</div><div class="who">Create</div><h3>Reports &amp; apps</h3><p>Modern reports and Fabric Apps on models the business already trusts.</p><div class="line"><span class="biz">A first draft in minutes, then action.</span><span class="tech">Power BI Desktop and Fabric Apps on one semantic model.</span></div><div class="go">Explore step 3 →</div></button>
+      <button class="node" data-stage="3" style="--c:var(--s4)" data-goto="s-chat"><div class="badge-n">4</div><div class="who">Decide</div><h3>Microsoft 365 Copilot</h3><p>Fabric IQ, Work IQ and Web IQ in one conversation.</p><div class="line"><span class="biz">Answers and actions, not just charts.</span><span class="tech">Governed Power BI data plus work and web context.</span></div><div class="go">Explore step 4 →</div></button>
+    </div>
+    <div class="story"><div class="cap" id="storyCap">Press <b>Play the story</b>, or click any step to jump in.</div><div class="dec" id="storyDec">Decision made</div></div>
+  </div>
+</section>
+
+<!-- ============ 6. ONELAKE ============ -->
+<section class="slide" id="s-lake" data-title="1 · Unify with OneLake" style="--c:var(--s1)">
+  <div class="eyebrow"><span class="num">1</span>Unify</div>
+  <h2>Every source. <span style="color:var(--s1)">One lake.</span></h2>
+  <div class="uc" data-uc="lake"></div>
+  <div class="cols" style="grid-template-columns:1fr">
+    <div class="panel">
+      <div class="lake" id="lake">
+        <svg id="lakesvg"></svg>
+        <div class="col" id="srcCol"></div>
+        <div class="mid"><div class="olake" id="olake"><div><b>OneLake</b><span><span class="biz">"OneDrive for data"<br>one copy of the truth</span><span class="tech">"OneDrive for data"<br>one copy · Delta Parquet</span></span></div></div></div>
+        <div class="col">
+          <div class="stat">Sources unified<div class="counter" id="lakeCount">0</div></div>
+          <div class="methods" id="lakeMethods"></div>
+          <div class="feat"><i>✔</i><span><b>One copy</b> of data, reused by every workload</span></div>
+          <div class="feat"><i>✔</i><span><b>No lock-in</b><span class="tech">: open Delta Parquet format</span></span></div>
+          <div class="feat"><i>✔</i><span><b>No copy sprawl</b><span class="tech">: shortcuts and mirroring</span></span></div>
+          <div class="feat"><i>✔</i><span><b>Governed once</b>: security and lineage follow the data</span></div>
+          <div class="stat" id="lakeNote">Click the sources to bring them in. Three or more unlock a single semantic layer.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. AGENT DEV ============ -->
+<section class="slide" id="s-agent" data-title="2 · Build with AI agents" style="--c:var(--s2)">
+  <div class="eyebrow"><span class="num">2</span>Build with agents <span class="badge prev">Preview</span></div>
+  <h2>Describe the outcome. <span style="color:var(--s2)">The agent builds it.</span></h2>
+  <div class="uc" data-uc="agent"></div>
+  <div class="cols">
+    <div class="rail">
+      <ul>
+        <li><div><b>Ask in plain language</b><br><span>"Author the Bronze, Silver and Gold layers for our sales data…"</span></div></li>
+        <li><div><b>The agent plans, builds and verifies</b><br><span><span class="biz">14 items: data layers, notebooks, pipelines and a model.</span><span class="tech">Lakehouses, warehouse, notebooks, pipelines, variable library, semantic model.</span></span></div></li>
+        <li><div><b>You stay in control</b><br><span>It reads back the plan and waits for your approval before anything runs.</span></div></li>
+      </ul>
+      <div class="need"><b>What you need</b><span>A Fabric workspace and GitHub Copilot or Fabric Copilot in agent mode.</span></div>
+    </div>
+    <div class="panel" style="--c:var(--s2)">
+      <div class="tabs"><button class="tab on" data-tab="v">▶ See it</button><button class="tab" data-tab="t">✨ Try it</button><button class="btn sm g demo-open" data-demo="agent">▶ Full demo · 2:00</button></div>
+      <div class="pane on" data-pane="v"><div class="hero" data-demo="agent" role="button" tabindex="0" aria-label="Open the full agent-driven development demo">
+        <video muted loop playsinline preload="metadata" poster="assets/img/poster-agent-driven-dev.jpg"><source src="assets/videos/hero-agent.mp4" type="video/mp4"></video>
+        <span class="livechip"><i></i>Live demo · 0:28 loop</span>
+        <div class="herocap"><b>One prompt, 14 items built and verified</b><span class="playc">▶</span></div>
+      </div></div>
+      <div class="pane" data-pane="t"><div class="sim">
+        <div class="l">
+          <div class="chat" id="agChat"><div class="you">You</div><span id="agTxt"></span><span class="caret"></span></div>
+          <div class="modelrow"><span class="badge">Agent mode</span><span class="badge">Plan → approve → build</span></div>
+          <div class="row"><button class="btn sm p" id="agRun" style="background:linear-gradient(90deg,var(--s2),#7c5cf0);color:#fff">▶ Run the agent</button><button class="btn sm g" id="agReset">Reset</button></div>
+          <div class="progress"><i id="agBar"></i></div>
+          <div class="verdict" id="agVerdict"></div>
+        </div>
+        <div class="r"><div class="items" id="agItems"></div></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. MODERN REPORT ============ -->
+<section class="slide" id="s-report" data-title="3a · Modern reports" style="--c:var(--s3)">
+  <div class="eyebrow"><span class="num">3</span>Create · reports <span class="badge prev">New</span></div>
+  <h2>Modern reports, <span style="color:var(--s3)">from a prompt.</span></h2>
+  <div class="uc" data-uc="report"></div>
+  <div class="cols">
+    <div class="rail">
+      <ul>
+        <li><div><b>Pick a governed model</b><br><span>Start from a semantic model in the OneLake catalog.</span></div></li>
+        <li><div><b>Ask for the report you need</b><br><span>"Create a sales dashboard…" and Copilot builds pages, visuals and layout.</span></div></li>
+        <li><div><b>Iterate and polish in chat</b><br><span>Add a city page, change the theme, or edit as code in VS Code.</span></div></li>
+      </ul>
+      <div class="need"><b>What you need</b><span>Power BI Desktop, a governed semantic model and a GitHub Copilot license.</span></div>
+    </div>
+    <div class="panel" style="--c:var(--s3)">
+      <div class="tabs"><button class="tab on" data-tab="v">▶ See it</button><button class="tab" data-tab="t">✨ Try it</button><button class="btn sm g demo-open" data-demo="report">▶ Full demo · 2:10</button></div>
+      <div class="pane on" data-pane="v"><div class="hero" data-demo="report" role="button" tabindex="0" aria-label="Open the full modern reports demo">
+        <video muted loop playsinline preload="metadata" poster="assets/img/poster-modern-report.jpg"><source src="assets/videos/hero-report.mp4" type="video/mp4"></video>
+        <span class="livechip"><i></i>Live demo · 0:26 loop</span>
+        <div class="herocap"><b>One prompt becomes a full dashboard</b><span class="playc">▶</span></div>
+      </div></div>
+      <div class="pane" data-pane="t"><div class="mockwrap">
+        <div class="prompts"><span class="lbl">Ask Copilot</span>
+          <button class="prm" id="rpP1">✨ Create a sales dashboard</button>
+          <button class="prm" id="rpP2" disabled>＋ Add a page: net sales by city</button>
+          <button class="btn sm g" id="rpReset" style="margin-left:auto">Reset</button></div>
+        <div class="mtool" id="rpTheme" style="visibility:hidden"><span class="lbl">Theme</span>
+          <button class="sw on" data-th="boardroom" style="background:#2bb5c8" title="Boardroom"></button>
+          <button class="sw" data-th="violet" style="background:#7c5cf0" title="Electric violet"></button>
+          <button class="sw" data-th="neon" style="background:#1d6bff" title="Neon blue"></button>
+          <span class="vsc">⌨ Open in VS Code</span></div>
+        <div class="mock t-boardroom" id="rpMock"><div class="empty" id="rpEmpty">What do you want to build?<br><span>Choose a prompt above to see Copilot generate the report.</span></div></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. FABRIC APPS ============ -->
+<section class="slide" id="s-app" data-title="3b · Fabric Apps" style="--c:var(--s3)">
+  <div class="eyebrow"><span class="num">3</span>Create · apps <span class="badge prev">New</span></div>
+  <h2>From read-only dashboards to <span style="color:var(--s3)">actionable apps.</span></h2>
+  <div class="uc" data-uc="app"></div>
+  <div class="cols">
+    <div class="rail">
+      <ul>
+        <li><div><b>Same governed data, same security</b><br><span>Fabric Apps sit on your semantic model. No logic to rebuild.</span></div></li>
+        <li><div><b>An AI agent writes the app</b><br><span>"Add a Field Insights page so our field team can record customer interactions."</span></div></li>
+        <li><div><b>Insights flow back</b><br><span>People don't just <i>see</i> the numbers, they add to them.</span></div></li>
+      </ul>
+      <div class="need"><b>What you need</b><span>A Fabric workspace, VS Code with GitHub Copilot agent mode, and Node.js 20+.</span></div>
+    </div>
+    <div class="panel" style="--c:var(--s3)">
+      <div class="tabs"><button class="tab on" data-tab="v">▶ See it</button><button class="tab" data-tab="t">✨ Try it</button><button class="btn sm g demo-open" data-demo="app">▶ Full demo · 1:33</button></div>
+      <div class="pane on" data-pane="v"><div class="hero" data-demo="app" role="button" tabindex="0" aria-label="Open the full Fabric Apps demo">
+        <video muted loop playsinline preload="metadata" poster="assets/img/poster-report-to-app.jpg"><source src="assets/videos/hero-app.mp4" type="video/mp4"></video>
+        <span class="livechip"><i></i>Live demo · 0:30 loop</span>
+        <div class="herocap"><b>A prompt turns the report into an app</b><span class="playc">▶</span></div>
+      </div></div>
+      <div class="pane" data-pane="t"><div class="mockwrap">
+        <div class="mtool"><div class="toggle"><span>Read-only report</span><button class="tg" id="apToggle" aria-label="Turn into app"></button><span>Fabric App</span></div><span class="modepill ro" id="apMode">View only</span><span class="hint" id="apHint">Switch on "Fabric App" to see what changes.</span></div>
+        <div class="mock t-boardroom" id="apMock"></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. CHAT WITH DATA ============ -->
+<section class="slide" id="s-chat" data-title="4 · Decide in Copilot" style="--c:var(--s4)">
+  <div class="eyebrow"><span class="num">4</span>Decide <span class="badge ga">Fabric IQ in Copilot Chat</span></div>
+  <h2>Fabric IQ meets Work IQ: <span style="color:var(--s4)">chat with your Power BI data.</span></h2>
+  <div class="uc" data-uc="chat"></div>
+  <div class="cols">
+    <div class="rail">
+      <ul>
+        <li><div><b>Ask in Microsoft 365 Copilot</b><br><span>Answers grounded in governed Power BI semantic models.</span></div></li>
+        <li><div><b>Add the work context</b><br><span>Meetings, email and docs explain <i>why</i> the numbers moved.</span></div></li>
+        <li><div><b>Go from insight to action</b><br><span>Draft the email, book the review, message the owner.</span></div></li>
+      </ul>
+      <div class="layers">
+        <div class="lay"><img src="assets/img/icon-fabric-iq.png" alt=""><div><b style="color:var(--s1)">Fabric IQ</b><span>What happened: trusted numbers</span></div></div>
+        <div class="lay"><img src="assets/img/icon-work-iq.png" alt=""><div><b style="color:var(--s4)">Work IQ</b><span>Why: meetings, mail, files</span></div></div>
+        <div class="lay"><img src="assets/img/icon-web-iq.png" alt=""><div><b style="color:var(--pink)">Web IQ</b><span>What's next: the outside world</span></div></div>
+      </div>
+      <div class="need"><b>What you need</b><span>Microsoft 365 Copilot. Copilot (Premium) adds Work IQ.</span></div>
+    </div>
+    <div class="panel" style="--c:var(--s4)">
+      <div class="tabs"><button class="tab on" data-tab="v">▶ See it</button><button class="tab" data-tab="t" data-goto="s-sim">✨ Try it →</button><button class="btn sm g demo-open" data-demo="chat">▶ Full demo · 3:17</button></div>
+      <div class="pane on" data-pane="v"><div class="hero" data-demo="chat" role="button" tabindex="0" aria-label="Open the full chat with data demo">
+        <video muted loop playsinline preload="metadata" poster="assets/img/poster-chat-with-data.jpg"><source src="assets/videos/hero-chat.mp4" type="video/mp4"></video>
+        <span class="livechip"><i></i>Live demo · 0:28 loop</span>
+        <div class="herocap"><b>Fabric IQ and Work IQ in one answer</b><span class="playc">▶</span></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. GET STARTED ============ -->
+<section class="slide" id="s-start" data-title="Get started">
+  <div class="eyebrow">Your next step</div>
+  <h2>Start with <span class="grad">one decision.</span></h2>
+  <div class="offers">
+    <div class="offer" style="--c:var(--s1)"><div class="k">Try it yourself</div><h3>Free Fabric trial</h3><p>Start a free 60-day trial and connect your first source to OneLake.</p><a class="btn p" id="ctaTrial" target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/fabric/fundamentals/fabric-trial">Start the free trial&nbsp;↗</a></div>
+    <div class="offer" style="--c:var(--s3)"><div class="k">Build it together</div><h3>Hands-on workshop</h3><p>Bring one decision and one data source. Leave with a working semantic model.</p><a class="btn g" id="ctaWorkshop" href="#">Book a workshop</a></div>
+    <div class="offer" style="--c:var(--s4)"><div class="k">Prove the value</div><h3>Pilot in Copilot</h3><p>Give one team Fabric IQ and Work IQ in Microsoft 365 Copilot, on a decision that matters.</p><a class="btn g" id="ctaPilot" href="#">Plan a pilot</a></div>
+  </div>
+  <div class="startrow">
+    <div class="prep">
+      <div class="k">Before you start</div>
+      <div class="chks">
+        <div class="chk"><i>✔</i><span><b>One decision that matters</b>, and the people who make it.</span></div>
+        <div class="chk"><i>✔</i><span><b>One trusted semantic model.</b> Already on Power BI? You're most of the way there.</span></div>
+        <div class="chk"><i>✔</i><span><b>Two admin settings:</b> Copilot in Power BI and Fabric (on by default from 8 Dec 2026) and Fabric data in Microsoft Copilot.</span></div>
+        <div class="chk"><i>✔</i><span><b>The right licenses:</b> Microsoft 365 Copilot (Premium) for Work IQ; GitHub Copilot for building reports and apps.</span></div>
+      </div>
+    </div>
+    <div class="team"><div class="k">Your Microsoft team</div><div class="contact" hidden></div><div class="teamfb" id="teamFb">Ask your Microsoft contact to set up the next step.</div><img class="qr" id="qr" alt="Scan to book a conversation" hidden></div>
+  </div>
+  <div class="trust">🔒 <b>Your existing access controls and governance carry over.</b> People only see what they're already allowed to see.</div>
+  <div class="links">
+    <a href="https://blogs.microsoft.com/blog/2026/09/28/new-microsoft-data-innovations-unlock-what-only-your-business-knows/" target="_blank" rel="noopener">Microsoft blog: new data innovations</a>
+    <a href="https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric" target="_blank" rel="noopener">Learn: Microsoft Copilot in Power BI and Fabric</a>
+    <a href="https://learn.microsoft.com/en-us/fabric/apps/create-app-with-github-copilot" target="_blank" rel="noopener">Learn: build a Fabric app with GitHub Copilot</a>
+    <a href="https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-at-microsoft-build-2026-the-agentic-era-of-analytics/5191671" target="_blank" rel="noopener">Power BI at Build 2026</a>
+  </div>
+</section>
+
+
+<!-- chrome: theatre, library, lightbox, toast, controls -->
+<div class="theatre" id="theatre" role="dialog" aria-modal="true" aria-label="Full demo">
+  <div class="th"><div><b id="thTitle"></b> <span class="meta" id="thMeta"></span></div><button class="x" id="thClose" aria-label="Close demo">×</button></div>
+  <video id="thVideo" controls playsinline preload="none"></video>
+  <div class="chap" id="thChap"></div>
+  <div class="thnote">Recorded in a demo tenant with sample data. Some features are in preview.</div>
+</div>
+<div class="library" id="library" role="dialog" aria-modal="true" aria-label="Demo library">
+  <div class="lbh"><div><h3>Demo library</h3><div class="meta">Four short demos, 9 minutes in total. Pick the one that fits your audience.</div></div><button class="x" id="lbClose" aria-label="Close library">×</button></div>
+  <div class="lbg" id="lbGrid"></div>
+</div>
+<div class="lightbox" id="lightbox"><img src="assets/img/microsoft-iq.png" alt="Microsoft IQ"></div>
+<div class="toast" id="toast"></div>
+
+<div class="bottombar">
+  <div class="dots" id="dots"></div>
+  <div class="disc" id="disc">Some capabilities are in preview and subject to change. Scenario data in interactive demos is fictional.</div>
+  <div class="ctrls">
+    <button class="cbtn" id="btnDemos" title="Demo library (V)">▶ Demos</button>
+    <button class="cbtn" id="btnDepth" title="Business / technical view (T)">◐ Business</button>
+    <button class="cbtn nbtn" id="btnPrev" aria-label="Previous">◀</button>
+    <button class="cbtn nbtn" id="btnNext" aria-label="Next">▶</button>
+    <button class="cbtn" id="btnFull" title="Fullscreen (F)">⛶</button>
+  </div>
+</div>
+
+</div></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/scenarios.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
